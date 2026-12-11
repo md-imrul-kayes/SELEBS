@@ -1,0 +1,14 @@
+# Compiled classes
+*.class
+
+# Local data files (may contain credentials / personal records)
+File/data/*.txt
+!File/data/users.txt.example
+
+# Archives
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.iml

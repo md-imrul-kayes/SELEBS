@@ -1,0 +1,4 @@
+# Copy this file to users.txt and set your own login.
+# Format per line: username;password
+# users.txt itself is git-ignored and must never be committed.
+your-username;your-password
